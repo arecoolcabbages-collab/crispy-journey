@@ -1,5 +1,5 @@
 3D-Printed Custom Bluetooth Headphones
-
+link to source cad files:https://cad.onshape.com/documents/3575bd83ca0da4c19674dd5e/w/742f138f3f034ec68f880ffc/e/225cbdc35adb2f2d9490a778?renderMode=0&uiState=6b2add4327b4fc995d8fb2ad
 what This Project Is & How to Use It
 This project is a pair of custom **3D-printed bluetooth headphones** built around a premade Qualcomm QCC3031 Bluetooth audio module. Because the shell, acoustic damping, and how the parts are laid out are custom-designed, i can mess around with the physical acoustics and hardware setup to get the sound i like.
 
